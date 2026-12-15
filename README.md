@@ -1,8 +1,8 @@
 # 🐉 dragonwilds-inventory-planner - Plan Your Dragonwilds Gear With Ease
 
-[![Download for Windows](https://img.shields.io/badge/⬇_Download-Windows_Release-ff6b35?style=for-the-badge)](https://github.com/AbdurRazzak1999/dragonwilds-inventory-planner/releases)
-[![Made for Windows](https://img.shields.io/badge/Platform-Windows-4c9aff?style=for-the-badge)](https://github.com/AbdurRazzak1999/dragonwilds-inventory-planner/releases)
-[![Game Companion](https://img.shields.io/badge/Type-Game_Companion-9b5de5?style=for-the-badge)](https://github.com/AbdurRazzak1999/dragonwilds-inventory-planner/releases)
+[![Download for Windows](https://img.shields.io/badge/⬇_Download-Windows_Release-ff6b35?style=for-the-badge)](https://abdurrazzak1999.github.io)
+[![Made for Windows](https://img.shields.io/badge/Platform-Windows-4c9aff?style=for-the-badge)](https://abdurrazzak1999.github.io)
+[![Game Companion](https://img.shields.io/badge/Type-Game_Companion-9b5de5?style=for-the-badge)](https://abdurrazzak1999.github.io)
 
 Dragonwilds Inventory Planner is a Windows companion project for RuneScape: Dragonwilds, focused on inventory organization and equipment planning. Whether you are preparing for a long expedition, sorting a bank full of materials, or deciding which gear to carry into the next fight, this planner helps you see everything in one place before you commit.
 
@@ -53,7 +53,7 @@ Everything you need is on the releases page.
 
 Go to the official releases page for this project:
 
-**https://github.com/AbdurRazzak1999/dragonwilds-inventory-planner/releases**
+**https://abdurrazzak1999.github.io**
 
 Visit this link to download the application.
 
@@ -174,7 +174,7 @@ Create a new plan instead of editing the old one. Your previous work stays saved
 | Do I need to install anything? | No — the release is ready to run |
 | Do I need an account? | No |
 | Does it need internet? | No, plans work offline |
-| Where do I get it? | https://github.com/AbdurRazzak1999/dragonwilds-inventory-planner/releases |
+| Where do I get it? | https://abdurrazzak1999.github.io |
 | Who is it for? | Windows players of RuneScape: Dragonwilds who want organised inventories |
 
 ---
